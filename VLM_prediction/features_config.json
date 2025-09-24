@@ -1,0 +1,80 @@
+{
+  "features": {
+    "gender": {
+      "type": "categorical",
+      "options": ["male", "female"],
+      "required": true,
+      "display_name": "Gender",
+      "description": "Person's gender classification"
+    },
+    "age_group": {
+      "type": "categorical", 
+      "options": ["[0–5]", "[5–12]", "[13–18]", "[18–28]", "[28–38]", "[38–48]", "[48–58]", "[58–68]", "68+"],
+      "required": true,
+      "display_name": "Age Group",
+      "description": "Age range classification"
+    },
+    "exact_age": {
+      "type": "numeric",
+      "min_value": 0,
+      "max_value": 100,
+      "required": true,
+      "display_name": "Exact Age",
+      "description": "Estimated exact age in years"
+    },
+    "glasses": {
+      "type": "boolean",
+      "required": false,
+      "display_name": "Glasses",
+      "description": "Person wearing glasses",
+      "category": "accessories"
+    },
+    "cap": {
+      "type": "boolean", 
+      "required": false,
+      "display_name": "Cap/Hat",
+      "description": "Person wearing a cap or hat",
+      "category": "headwear"
+    },
+    "hood": {
+      "type": "boolean",
+      "required": false, 
+      "display_name": "Hood",
+      "description": "Person wearing a hood",
+      "category": "headwear"
+    },
+    "headscarf": {
+      "type": "boolean",
+      "required": false,
+      "display_name": "Headscarf",
+      "description": "Person wearing a headscarf",
+      "category": "headwear"
+    },
+    "mask": {
+      "type": "boolean",
+      "required": false,
+      "display_name": "Face Mask", 
+      "description": "Person wearing a face mask",
+      "category": "face_covering"
+    },
+    "occlusion": {
+      "type": "boolean",
+      "required": false,
+      "display_name": "Occlusion",
+      "description": "Person partially blocked by objects or other people",
+      "category": "visibility"
+    }
+  },
+  "categories": {
+    "demographics": ["gender", "age_group", "exact_age"],
+    "accessories": ["glasses"],
+    "headwear": ["cap", "hood", "headscarf"], 
+    "face_covering": ["mask"],
+    "visibility": ["occlusion"]
+  },
+  "client_settings": {
+    "enabled_features": ["gender", "age_group", "exact_age", "glasses", "cap", "hood", "headscarf", "mask", "occlusion"],
+    "filter_sample_size": 10,
+    "display_random_sample": true
+  }
+}

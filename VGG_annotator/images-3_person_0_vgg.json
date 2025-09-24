@@ -1,0 +1,31 @@
+{
+    "images-3_person_0.jpg": {
+        "fileref": "",
+        "size": 37312,
+        "filename": "images-3_person_0.jpg",
+        "base64_img_data": "",
+        "file_attributes": {},
+        "regions": {
+            "0": {
+                "shape_attributes": {
+                    "name": "rect",
+                    "x": 0,
+                    "y": 0,
+                    "width": 256,
+                    "height": 256
+                },
+                "region_attributes": {
+                    "gender": "male",
+                    "age_group": "[26-35]",
+                    "exact_age": "30",
+                    "glasses": "False",
+                    "cap": "False",
+                    "hood": "False",
+                    "headscarf": "False",
+                    "mask": "False",
+                    "occlusion": "False"
+                }
+            }
+        }
+    }
+}

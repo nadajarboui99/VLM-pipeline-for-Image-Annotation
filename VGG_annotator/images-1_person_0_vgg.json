@@ -1,0 +1,31 @@
+{
+    "images-1_person_0.jpg": {
+        "fileref": "",
+        "size": 46894,
+        "filename": "images-1_person_0.jpg",
+        "base64_img_data": "",
+        "file_attributes": {},
+        "regions": {
+            "0": {
+                "shape_attributes": {
+                    "name": "rect",
+                    "x": 0,
+                    "y": 0,
+                    "width": 256,
+                    "height": 256
+                },
+                "region_attributes": {
+                    "gender": "female",
+                    "age_group": "[20-25]",
+                    "exact_age": "23",
+                    "glasses": "False",
+                    "cap": "False",
+                    "hood": "False",
+                    "headscarf": "False",
+                    "mask": "False",
+                    "occlusion": "False"
+                }
+            }
+        }
+    }
+}

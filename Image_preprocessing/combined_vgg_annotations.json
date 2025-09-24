@@ -1,0 +1,205 @@
+{
+  "images-3_person_0.jpg": {
+    "fileref": "",
+    "size": 37312,
+    "filename": "images-3_person_0.jpg",
+    "base64_img_data": "",
+    "file_attributes": {},
+    "regions": {
+      "0": {
+        "shape_attributes": {
+          "name": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256
+        },
+        "region_attributes": {
+          "gender": "male",
+          "age_group": "[28\u201338]",
+          "exact_age": "35",
+          "glasses": "False",
+          "cap": "False",
+          "hood": "False",
+          "headscarf": "False",
+          "mask": "False",
+          "occlusion": "False"
+        }
+      }
+    }
+  },
+  "images-2_person_1.jpg": {
+    "fileref": "",
+    "size": 38896,
+    "filename": "images-2_person_1.jpg",
+    "base64_img_data": "",
+    "file_attributes": {},
+    "regions": {
+      "0": {
+        "shape_attributes": {
+          "name": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256
+        },
+        "region_attributes": {
+          "gender": "female",
+          "age_group": "[18\u201328]",
+          "exact_age": "22",
+          "glasses": "False",
+          "cap": "False",
+          "hood": "False",
+          "headscarf": "True",
+          "mask": "False",
+          "occlusion": "True"
+        }
+      }
+    }
+  },
+  "images-2_person_0.jpg": {
+    "fileref": "",
+    "size": 42278,
+    "filename": "images-2_person_0.jpg",
+    "base64_img_data": "",
+    "file_attributes": {},
+    "regions": {
+      "0": {
+        "shape_attributes": {
+          "name": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256
+        },
+        "region_attributes": {
+          "gender": "female",
+          "age_group": "[18\u201328]",
+          "exact_age": "25",
+          "glasses": "False",
+          "cap": "False",
+          "hood": "False",
+          "headscarf": "False",
+          "mask": "False",
+          "occlusion": "False"
+        }
+      }
+    }
+  },
+  "images-1_person_0.jpg": {
+    "fileref": "",
+    "size": 46894,
+    "filename": "images-1_person_0.jpg",
+    "base64_img_data": "",
+    "file_attributes": {},
+    "regions": {
+      "0": {
+        "shape_attributes": {
+          "name": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256
+        },
+        "region_attributes": {
+          "gender": "female",
+          "age_group": "[28\u201338]",
+          "exact_age": "32",
+          "glasses": "False",
+          "cap": "False",
+          "hood": "False",
+          "headscarf": "False",
+          "mask": "False",
+          "occlusion": "False"
+        }
+      }
+    }
+  },
+  "images-2_person_3.jpg": {
+    "fileref": "",
+    "size": 33690,
+    "filename": "images-2_person_3.jpg",
+    "base64_img_data": "",
+    "file_attributes": {},
+    "regions": {
+      "0": {
+        "shape_attributes": {
+          "name": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256
+        },
+        "region_attributes": {
+          "gender": "male",
+          "age_group": "[18\u201328]",
+          "exact_age": "25",
+          "glasses": "False",
+          "cap": "True",
+          "hood": "False",
+          "headscarf": "False",
+          "mask": "False",
+          "occlusion": "True"
+        }
+      }
+    }
+  },
+  "images_person_1.jpg": {
+    "fileref": "",
+    "size": 34842,
+    "filename": "images_person_1.jpg",
+    "base64_img_data": "",
+    "file_attributes": {},
+    "regions": {
+      "0": {
+        "shape_attributes": {
+          "name": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256
+        },
+        "region_attributes": {
+          "gender": "male",
+          "age_group": "[18\u201328]",
+          "exact_age": "25",
+          "glasses": "False",
+          "cap": "False",
+          "hood": "False",
+          "headscarf": "False",
+          "mask": "False",
+          "occlusion": "True"
+        }
+      }
+    }
+  },
+  "images_person_0.jpg": {
+    "fileref": "",
+    "size": 44817,
+    "filename": "images_person_0.jpg",
+    "base64_img_data": "",
+    "file_attributes": {},
+    "regions": {
+      "0": {
+        "shape_attributes": {
+          "name": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 256,
+          "height": 256
+        },
+        "region_attributes": {
+          "gender": "male",
+          "age_group": "[28\u201338]",
+          "exact_age": "35",
+          "glasses": "True",
+          "cap": "False",
+          "hood": "False",
+          "headscarf": "False",
+          "mask": "False",
+          "occlusion": "False"
+        }
+      }
+    }
+  }
+}

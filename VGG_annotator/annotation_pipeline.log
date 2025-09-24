@@ -1,0 +1,1048 @@
+2025-08-18 23:12:02,804 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images_person_0.jpg
+2025-08-18 23:12:02,804 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images_person_0.jpg
+2025-08-18 23:12:05,101 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images_person_0.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[28–38]",
+  "exact_age": 35,
+  "attributes": {
+    "glasses": true,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-18 23:12:05,121 - INFO - Saved VGG annotation to ../VGG_annotator/images_person_0_vgg.json
+2025-08-18 23:12:05,121 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images_person_1.jpg
+2025-08-18 23:12:05,122 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images_person_1.jpg
+2025-08-18 23:12:07,149 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images_person_1.jpg: ```json
+{
+  "gender": "female",
+  "age_group": "[18–28]",
+  "exact_age": 25,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": true
+  }
+}
+```
+
+2025-08-18 23:12:07,153 - INFO - Saved VGG annotation to ../VGG_annotator/images_person_1_vgg.json
+2025-08-19 16:01:08,775 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images_person_0.jpg
+2025-08-19 16:01:08,776 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images_person_0.jpg
+2025-08-19 16:01:10,740 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images_person_0.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[28–38]",
+  "exact_age": 35,
+  "attributes": {
+    "glasses": true,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-19 16:01:10,764 - INFO - Saved VGG annotation to ../VGG_annotator/images_person_0_vgg.json
+2025-08-19 16:01:10,764 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images_person_1.jpg
+2025-08-19 16:01:10,764 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images_person_1.jpg
+2025-08-19 16:01:12,993 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images_person_1.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[18–28]",
+  "exact_age": 25,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": true
+  }
+}
+```
+
+2025-08-19 16:01:12,997 - INFO - Saved VGG annotation to ../VGG_annotator/images_person_1_vgg.json
+2025-08-19 16:01:12,997 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-08-19 16:01:12,997 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-08-19 16:01:15,327 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-3_person_0.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[28–38]",
+  "exact_age": 35,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-19 16:01:15,330 - INFO - Saved VGG annotation to ../VGG_annotator/images-3_person_0_vgg.json
+2025-08-19 16:01:15,330 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-08-19 16:01:15,331 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-08-19 16:01:17,294 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-3_person_1.jpg: ```json
+{
+  "gender": "female",
+  "age_group": "[18–28]",
+  "exact_age": 25,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-19 16:01:17,297 - INFO - Saved VGG annotation to ../VGG_annotator/images-3_person_1_vgg.json
+2025-08-19 16:01:17,297 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-08-19 16:01:17,297 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-08-19 16:01:19,421 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-3_person_2.jpg: ```json
+{
+  "gender": "male or female",
+  "age_group": "[18–28]",
+  "exact_age": 25,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": true
+  }
+}
+```
+
+2025-08-19 16:01:19,425 - INFO - Saved VGG annotation to ../VGG_annotator/images-3_person_2_vgg.json
+2025-08-19 17:14:06,094 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-19 17:14:06,094 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-19 17:14:08,578 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-1_person_0.jpg: ```json
+{
+  "gender": "female",
+  "age_group": "[28–38]",
+  "exact_age": 32,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-19 17:14:08,596 - INFO - Saved VGG annotation to ../VGG_annotator/images-1_person_0_vgg.json
+2025-08-19 17:14:08,596 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images_person_0.jpg
+2025-08-19 17:14:08,596 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images_person_0.jpg
+2025-08-19 17:14:10,526 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images_person_0.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[28–38]",
+  "exact_age": 35,
+  "attributes": {
+    "glasses": true,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-19 17:14:10,531 - INFO - Saved VGG annotation to ../VGG_annotator/images_person_0_vgg.json
+2025-08-19 17:14:10,531 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images_person_1.jpg
+2025-08-19 17:14:10,531 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images_person_1.jpg
+2025-08-19 17:14:12,366 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images_person_1.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[18–28]",
+  "exact_age": 25,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": true
+  }
+}
+```
+
+2025-08-19 17:14:12,368 - INFO - Saved VGG annotation to ../VGG_annotator/images_person_1_vgg.json
+2025-08-19 17:14:12,369 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-08-19 17:14:12,369 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-08-19 17:14:14,762 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-3_person_0.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[28–38]",
+  "exact_age": 35,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-19 17:14:14,765 - INFO - Saved VGG annotation to ../VGG_annotator/images-3_person_0_vgg.json
+2025-08-19 17:14:14,765 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-08-19 17:14:14,766 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-08-19 17:14:16,564 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-3_person_1.jpg: ```json
+{
+  "gender": "female",
+  "age_group": "[18–28]",
+  "exact_age": 24,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-19 17:14:16,566 - INFO - Saved VGG annotation to ../VGG_annotator/images-3_person_1_vgg.json
+2025-08-19 17:14:16,566 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-08-19 17:14:16,567 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-08-19 17:14:18,801 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-3_person_2.jpg: ```json
+{
+  "gender": "female",
+  "age_group": "[18–28]",
+  "exact_age": 25,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": true
+  }
+}
+```
+
+2025-08-19 17:14:18,805 - INFO - Saved VGG annotation to ../VGG_annotator/images-3_person_2_vgg.json
+2025-08-19 17:14:34,186 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-19 17:14:34,186 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-19 17:14:36,124 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-1_person_0.jpg: ```json
+{
+  "gender": "female",
+  "age_group": "[28–38]",
+  "exact_age": 35,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-19 17:14:36,143 - INFO - Saved VGG annotation to ../VGG_annotator/images-1_person_0_vgg.json
+2025-08-19 17:14:36,143 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images_person_0.jpg
+2025-08-19 17:14:36,144 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images_person_0.jpg
+2025-08-19 17:14:38,257 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images_person_0.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[28–38]",
+  "exact_age": 35,
+  "attributes": {
+    "glasses": true,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-19 17:14:38,260 - INFO - Saved VGG annotation to ../VGG_annotator/images_person_0_vgg.json
+2025-08-19 17:14:38,260 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images_person_1.jpg
+2025-08-19 17:14:38,260 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images_person_1.jpg
+2025-08-19 17:14:39,809 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images_person_1.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[18–28]",
+  "exact_age": 25,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": true
+  }
+}
+```
+
+2025-08-19 17:14:39,811 - INFO - Saved VGG annotation to ../VGG_annotator/images_person_1_vgg.json
+2025-08-19 17:14:39,812 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-08-19 17:14:39,812 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-08-19 17:14:41,756 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-3_person_0.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[28–38]",
+  "exact_age": 35,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-19 17:14:41,758 - INFO - Saved VGG annotation to ../VGG_annotator/images-3_person_0_vgg.json
+2025-08-19 17:14:41,759 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-08-19 17:14:41,759 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-08-19 17:14:43,490 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-3_person_1.jpg: ```json
+{
+  "gender": "female",
+  "age_group": "[18–28]",
+  "exact_age": 23,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-19 17:14:43,493 - INFO - Saved VGG annotation to ../VGG_annotator/images-3_person_1_vgg.json
+2025-08-19 17:14:43,493 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-08-19 17:14:43,494 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-08-19 17:14:45,342 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-3_person_2.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[18–28]",
+  "exact_age": 25,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": true
+  }
+}
+```
+
+2025-08-19 17:14:45,343 - INFO - Saved VGG annotation to ../VGG_annotator/images-3_person_2_vgg.json
+2025-08-19 17:14:47,187 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-19 17:14:47,187 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-19 17:14:49,363 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-1_person_0.jpg: ```json
+{
+  "gender": "female",
+  "age_group": "[28–38]",
+  "exact_age": 33,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-19 17:14:49,376 - INFO - Saved VGG annotation to ../VGG_annotator/images-1_person_0_vgg.json
+2025-08-19 17:14:49,376 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images_person_0.jpg
+2025-08-19 17:14:49,376 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images_person_0.jpg
+2025-08-19 17:14:51,280 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images_person_0.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[28–38]",
+  "exact_age": 35,
+  "attributes": {
+    "glasses": true,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-19 17:14:51,282 - INFO - Saved VGG annotation to ../VGG_annotator/images_person_0_vgg.json
+2025-08-19 17:14:51,283 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images_person_1.jpg
+2025-08-19 17:14:51,283 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images_person_1.jpg
+2025-08-19 17:14:52,916 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images_person_1.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[18–28]",
+  "exact_age": 25,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": true
+  }
+}
+```
+
+2025-08-19 17:14:52,919 - INFO - Saved VGG annotation to ../VGG_annotator/images_person_1_vgg.json
+2025-08-19 17:14:52,919 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-08-19 17:14:52,919 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-08-19 17:14:54,454 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-3_person_0.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[28–38]",
+  "exact_age": 35,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-19 17:14:54,459 - INFO - Saved VGG annotation to ../VGG_annotator/images-3_person_0_vgg.json
+2025-08-19 17:14:54,459 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-08-19 17:14:54,460 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-08-19 17:14:54,763 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-3_person_1.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 17:14:54,763 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-08-19 17:14:54,763 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-08-19 17:14:54,764 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-08-19 17:14:54,987 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-3_person_2.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 17:14:54,988 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-08-19 19:20:04,376 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-19 19:20:04,376 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-19 19:20:06,396 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-1_person_0.jpg: ```json
+{
+  "gender": "female",
+  "age_group": "[18–28]",
+  "exact_age": 25,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-19 19:20:06,415 - INFO - Saved VGG annotation to ../VGG_annotator/images-1_person_0_vgg.json
+2025-08-19 19:20:06,415 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images_person_0.jpg
+2025-08-19 19:20:06,416 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images_person_0.jpg
+2025-08-19 19:20:08,749 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images_person_0.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[28–38]",
+  "exact_age": 35,
+  "attributes": {
+    "glasses": true,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-19 19:20:08,753 - INFO - Saved VGG annotation to ../VGG_annotator/images_person_0_vgg.json
+2025-08-19 19:20:08,753 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images_person_1.jpg
+2025-08-19 19:20:08,753 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images_person_1.jpg
+2025-08-19 19:20:11,821 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images_person_1.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[18–28]",
+  "exact_age": 25,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": true
+  }
+}
+```
+
+2025-08-19 19:20:11,824 - INFO - Saved VGG annotation to ../VGG_annotator/images_person_1_vgg.json
+2025-08-19 19:20:11,824 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-2_person_1.jpg
+2025-08-19 19:20:11,825 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-2_person_1.jpg
+2025-08-19 19:20:13,875 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-2_person_1.jpg: ```json
+{
+  "gender": "female",
+  "age_group": "[18–28]",
+  "exact_age": 24,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": true,
+    "mask": false,
+    "occlusion": true
+  }
+}
+```
+
+2025-08-19 19:20:13,878 - INFO - Saved VGG annotation to ../VGG_annotator/images-2_person_1_vgg.json
+2025-08-19 19:20:13,878 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-2_person_0.jpg
+2025-08-19 19:20:13,878 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-2_person_0.jpg
+2025-08-19 19:20:16,325 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-2_person_0.jpg: ```json
+{
+  "gender": "female",
+  "age_group": "[28–38]",
+  "exact_age": 32,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-19 19:20:16,328 - INFO - Saved VGG annotation to ../VGG_annotator/images-2_person_0_vgg.json
+2025-08-19 19:20:16,329 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-2_person_2.jpg
+2025-08-19 19:20:16,329 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-2_person_2.jpg
+2025-08-19 19:20:19,194 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-2_person_2.jpg: ```json
+{
+  "gender": "female",
+  "age_group": "[28–38]",
+  "exact_age": 35,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": true
+  }
+}
+```
+
+2025-08-19 19:20:19,197 - INFO - Saved VGG annotation to ../VGG_annotator/images-2_person_2_vgg.json
+2025-08-19 19:20:19,197 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-2_person_3.jpg
+2025-08-19 19:20:19,197 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-2_person_3.jpg
+2025-08-19 19:20:21,443 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-2_person_3.jpg: ```json
+{
+  "gender": "female",
+  "age_group": "[18–28]",
+  "exact_age": 25,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": true
+  }
+}
+```
+
+2025-08-19 19:20:21,445 - INFO - Saved VGG annotation to ../VGG_annotator/images-2_person_3_vgg.json
+2025-08-19 19:20:21,445 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-2_person_7.jpg
+2025-08-19 19:20:21,445 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-2_person_7.jpg
+2025-08-19 19:20:23,388 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-2_person_7.jpg: ```json
+{
+  "gender": "female",
+  "age_group": "[18–28]",
+  "exact_age": 25,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": true
+  }
+}
+```
+
+2025-08-19 19:20:23,389 - INFO - Saved VGG annotation to ../VGG_annotator/images-2_person_7_vgg.json
+2025-08-19 19:20:23,390 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-08-19 19:20:23,390 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-08-19 19:20:25,437 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-3_person_0.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[28–38]",
+  "exact_age": 35,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-19 19:20:25,439 - INFO - Saved VGG annotation to ../VGG_annotator/images-3_person_0_vgg.json
+2025-08-19 19:20:25,439 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-08-19 19:20:25,439 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-08-19 19:20:27,282 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-3_person_1.jpg: ```json
+{
+  "gender": "female",
+  "age_group": "[18–28]",
+  "exact_age": 25,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-19 19:20:27,285 - INFO - Saved VGG annotation to ../VGG_annotator/images-3_person_1_vgg.json
+2025-08-19 19:20:27,285 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-2_person_4.jpg
+2025-08-19 19:20:27,286 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-2_person_4.jpg
+2025-08-19 19:20:29,430 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-2_person_4.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[18–28]",
+  "exact_age": 25,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": true
+  }
+}
+```
+
+2025-08-19 19:20:29,431 - INFO - Saved VGG annotation to ../VGG_annotator/images-2_person_4_vgg.json
+2025-08-19 19:20:29,432 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-08-19 19:20:29,432 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-08-19 19:20:31,378 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-3_person_2.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[18–28]",
+  "exact_age": 25,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": true
+  }
+}
+```
+
+2025-08-19 19:20:31,381 - INFO - Saved VGG annotation to ../VGG_annotator/images-3_person_2_vgg.json
+2025-08-19 19:20:31,381 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-2_person_5.jpg
+2025-08-19 19:20:31,381 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-2_person_5.jpg
+2025-08-19 19:20:33,937 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-2_person_5.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[28–38]",
+  "exact_age": 35,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": true
+  }
+}
+```
+
+2025-08-19 19:20:33,940 - INFO - Saved VGG annotation to ../VGG_annotator/images-2_person_5_vgg.json
+2025-08-19 19:20:35,883 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-19 19:20:35,883 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-19 19:20:38,036 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-1_person_0.jpg: ```json
+{
+  "gender": "female",
+  "age_group": "[28–38]",
+  "exact_age": 32,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-19 19:20:38,056 - INFO - Saved VGG annotation to ../VGG_annotator/images-1_person_0_vgg.json
+2025-08-19 19:20:38,056 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images_person_0.jpg
+2025-08-19 19:20:38,056 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images_person_0.jpg
+2025-08-19 19:20:40,157 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images_person_0.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[28–38]",
+  "exact_age": 35,
+  "attributes": {
+    "glasses": true,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-19 19:20:40,159 - INFO - Saved VGG annotation to ../VGG_annotator/images_person_0_vgg.json
+2025-08-19 19:20:40,160 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images_person_1.jpg
+2025-08-19 19:20:40,160 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images_person_1.jpg
+2025-08-19 19:20:51,654 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images_person_1.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[18–28]",
+  "exact_age": 25,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": true
+  }
+}
+```
+
+2025-08-19 19:20:51,657 - INFO - Saved VGG annotation to ../VGG_annotator/images_person_1_vgg.json
+2025-08-19 19:20:51,657 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-2_person_1.jpg
+2025-08-19 19:20:51,657 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-2_person_1.jpg
+2025-08-19 19:20:52,107 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-2_person_1.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:52,108 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-2_person_1.jpg
+2025-08-19 19:20:52,109 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-2_person_0.jpg
+2025-08-19 19:20:52,110 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-2_person_0.jpg
+2025-08-19 19:20:52,410 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-2_person_0.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:52,411 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-2_person_0.jpg
+2025-08-19 19:20:52,411 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-2_person_2.jpg
+2025-08-19 19:20:52,412 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-2_person_2.jpg
+2025-08-19 19:20:52,688 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-2_person_2.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:52,688 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-2_person_2.jpg
+2025-08-19 19:20:52,688 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-2_person_3.jpg
+2025-08-19 19:20:52,689 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-2_person_3.jpg
+2025-08-19 19:20:52,920 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-2_person_3.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:52,921 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-2_person_3.jpg
+2025-08-19 19:20:52,921 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-2_person_7.jpg
+2025-08-19 19:20:52,922 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-2_person_7.jpg
+2025-08-19 19:20:53,206 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-2_person_7.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:53,208 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-2_person_7.jpg
+2025-08-19 19:20:53,208 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-08-19 19:20:53,209 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-08-19 19:20:53,486 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-3_person_0.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:53,487 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-08-19 19:20:53,488 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-08-19 19:20:53,488 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-08-19 19:20:53,779 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-3_person_1.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:53,781 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-08-19 19:20:53,781 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-2_person_4.jpg
+2025-08-19 19:20:53,782 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-2_person_4.jpg
+2025-08-19 19:20:54,038 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-2_person_4.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:54,038 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-2_person_4.jpg
+2025-08-19 19:20:54,038 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-08-19 19:20:54,039 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-08-19 19:20:54,328 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-3_person_2.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:54,329 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-08-19 19:20:54,329 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-2_person_5.jpg
+2025-08-19 19:20:54,330 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-2_person_5.jpg
+2025-08-19 19:20:54,602 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-2_person_5.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:54,603 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-2_person_5.jpg
+2025-08-19 19:20:56,515 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-19 19:20:56,515 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-19 19:20:56,809 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-1_person_0.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:56,810 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-19 19:20:56,810 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images_person_0.jpg
+2025-08-19 19:20:56,811 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images_person_0.jpg
+2025-08-19 19:20:57,083 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images_person_0.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:57,084 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images_person_0.jpg
+2025-08-19 19:20:57,084 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images_person_1.jpg
+2025-08-19 19:20:57,084 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images_person_1.jpg
+2025-08-19 19:20:57,338 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images_person_1.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:57,339 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images_person_1.jpg
+2025-08-19 19:20:57,339 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-2_person_1.jpg
+2025-08-19 19:20:57,340 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-2_person_1.jpg
+2025-08-19 19:20:57,612 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-2_person_1.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:57,613 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-2_person_1.jpg
+2025-08-19 19:20:57,613 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-2_person_0.jpg
+2025-08-19 19:20:57,614 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-2_person_0.jpg
+2025-08-19 19:20:57,854 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-2_person_0.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:57,854 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-2_person_0.jpg
+2025-08-19 19:20:57,854 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-2_person_2.jpg
+2025-08-19 19:20:57,855 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-2_person_2.jpg
+2025-08-19 19:20:58,142 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-2_person_2.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:58,143 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-2_person_2.jpg
+2025-08-19 19:20:58,143 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-2_person_3.jpg
+2025-08-19 19:20:58,143 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-2_person_3.jpg
+2025-08-19 19:20:58,391 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-2_person_3.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:58,392 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-2_person_3.jpg
+2025-08-19 19:20:58,392 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-2_person_7.jpg
+2025-08-19 19:20:58,392 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-2_person_7.jpg
+2025-08-19 19:20:58,679 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-2_person_7.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:58,680 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-2_person_7.jpg
+2025-08-19 19:20:58,680 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-08-19 19:20:58,681 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-08-19 19:20:58,965 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-3_person_0.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:58,967 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-08-19 19:20:58,967 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-08-19 19:20:58,967 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-08-19 19:20:59,244 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-3_person_1.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:59,245 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-08-19 19:20:59,245 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-2_person_4.jpg
+2025-08-19 19:20:59,246 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-2_person_4.jpg
+2025-08-19 19:20:59,514 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-2_person_4.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:59,515 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-2_person_4.jpg
+2025-08-19 19:20:59,515 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-08-19 19:20:59,516 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-08-19 19:20:59,780 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-3_person_2.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:59,781 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-08-19 19:20:59,782 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-2_person_5.jpg
+2025-08-19 19:20:59,782 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-2_person_5.jpg
+2025-08-19 19:20:59,996 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-2_person_5.jpg: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-19 19:20:59,997 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-2_person_5.jpg
+2025-08-21 19:14:48,384 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-21 19:14:48,384 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-21 19:14:48,700 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-1_person_0.jpg: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-21 19:14:48,701 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-21 19:38:24,887 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-21 19:38:24,887 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-21 19:38:25,190 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-1_person_0.jpg: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-21 19:38:25,191 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-21 19:39:33,062 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-21 19:39:33,062 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-21 19:39:33,314 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-1_person_0.jpg: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-21 19:39:33,314 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-21 19:39:33,314 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-08-21 19:39:33,314 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-08-21 19:39:33,562 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-3_person_0.jpg: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-21 19:39:33,563 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-08-21 19:39:33,563 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-08-21 19:39:33,564 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-08-21 19:39:33,810 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-3_person_1.jpg: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-21 19:39:33,812 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-08-21 19:39:33,812 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-08-21 19:39:33,813 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-08-21 19:39:34,020 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-3_person_2.jpg: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-21 19:39:34,021 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-08-21 19:40:58,083 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-21 19:40:58,083 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-21 19:40:58,340 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-1_person_0.jpg: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-21 19:40:58,341 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-21 19:46:10,918 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-21 19:46:10,918 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-21 19:46:11,254 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-1_person_0.jpg: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-21 19:46:11,255 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-21 20:02:37,306 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-21 20:02:37,306 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-21 20:02:37,628 - ERROR - Gemini API call failed for ../Image_preprocessing/enhanced_images/images-1_person_0.jpg: 400 Client Error: Bad Request for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent
+2025-08-21 20:02:37,629 - WARNING - No Gemini response for ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-21 20:05:57,148 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-21 20:05:57,148 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-21 20:05:59,509 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-1_person_0.jpg: ```json
+{
+  "gender": "female",
+  "age_group": "[20-25]",
+  "exact_age": 23,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-21 20:05:59,529 - INFO - Saved VGG annotation to ../VGG_annotator/images-1_person_0_vgg.json
+2025-08-21 20:16:05,104 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-21 20:16:05,104 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-08-21 20:16:07,269 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-1_person_0.jpg: ```json
+{
+  "gender": "female",
+  "age_group": "[20-25]",
+  "exact_age": 23,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-21 20:16:07,290 - INFO - Saved VGG annotation to ../VGG_annotator/images-1_person_0_vgg.json
+2025-08-21 20:16:07,290 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-08-21 20:16:07,290 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-08-21 20:16:09,082 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-3_person_0.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[26-35]",
+  "exact_age": 30,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-21 20:16:09,086 - INFO - Saved VGG annotation to ../VGG_annotator/images-3_person_0_vgg.json
+2025-08-21 20:16:09,086 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-08-21 20:16:09,087 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-08-21 20:16:10,855 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-3_person_1.jpg: ```json
+{
+  "gender": "female",
+  "age_group": "[20-25]",
+  "exact_age": 22,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-08-21 20:16:10,857 - INFO - Saved VGG annotation to ../VGG_annotator/images-3_person_1_vgg.json
+2025-08-21 20:16:10,858 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-08-21 20:16:10,858 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-08-21 20:16:12,995 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-3_person_2.jpg: ```json
+{
+  "gender": "unknown",
+  "age_group": "unknown",
+  "exact_age": -1,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": true
+  }
+}
+```
+
+2025-08-21 20:16:12,998 - INFO - Saved VGG annotation to ../VGG_annotator/images-3_person_2_vgg.json
+2025-09-16 12:37:46,219 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-09-16 12:37:46,220 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-1_person_0.jpg
+2025-09-16 12:37:58,439 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-1_person_0.jpg: ```json
+{
+  "gender": "female",
+  "age_group": "[20-25]",
+  "exact_age": 23,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-09-16 12:37:58,458 - INFO - Saved VGG annotation to ../VGG_annotator/images-1_person_0_vgg.json
+2025-09-16 12:37:58,458 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-09-16 12:37:58,458 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_0.jpg
+2025-09-16 12:38:02,424 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-3_person_0.jpg: ```json
+{
+  "gender": "male",
+  "age_group": "[26-35]",
+  "exact_age": 30,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-09-16 12:38:02,427 - INFO - Saved VGG annotation to ../VGG_annotator/images-3_person_0_vgg.json
+2025-09-16 12:38:02,428 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-09-16 12:38:02,428 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_1.jpg
+2025-09-16 12:38:04,982 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-3_person_1.jpg: ```json
+{
+  "gender": "female",
+  "age_group": "[20-25]",
+  "exact_age": 22,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": false
+  }
+}
+```
+
+2025-09-16 12:38:04,986 - INFO - Saved VGG annotation to ../VGG_annotator/images-3_person_1_vgg.json
+2025-09-16 12:38:04,987 - INFO - Processing image: ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-09-16 12:38:04,987 - INFO - Successfully encoded image: ../Image_preprocessing/enhanced_images/images-3_person_2.jpg
+2025-09-16 12:38:07,134 - INFO - Gemini API response for ../Image_preprocessing/enhanced_images/images-3_person_2.jpg: ```json
+{
+  "gender": "unknown",
+  "age_group": "unknown",
+  "exact_age": -1,
+  "attributes": {
+    "glasses": false,
+    "cap": false,
+    "hood": false,
+    "headscarf": false,
+    "mask": false,
+    "occlusion": true
+  }
+}
+```
+
+2025-09-16 12:38:07,137 - INFO - Saved VGG annotation to ../VGG_annotator/images-3_person_2_vgg.json

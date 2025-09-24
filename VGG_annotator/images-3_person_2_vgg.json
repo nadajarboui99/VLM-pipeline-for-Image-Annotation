@@ -1,0 +1,31 @@
+{
+    "images-3_person_2.jpg": {
+        "fileref": "",
+        "size": 25923,
+        "filename": "images-3_person_2.jpg",
+        "base64_img_data": "",
+        "file_attributes": {},
+        "regions": {
+            "0": {
+                "shape_attributes": {
+                    "name": "rect",
+                    "x": 0,
+                    "y": 0,
+                    "width": 256,
+                    "height": 256
+                },
+                "region_attributes": {
+                    "gender": "unknown",
+                    "age_group": "unknown",
+                    "exact_age": "-1",
+                    "glasses": "False",
+                    "cap": "False",
+                    "hood": "False",
+                    "headscarf": "False",
+                    "mask": "False",
+                    "occlusion": "True"
+                }
+            }
+        }
+    }
+}
